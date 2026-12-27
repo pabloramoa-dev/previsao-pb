@@ -1,0 +1,729 @@
+versao: 1
+uf: PB
+nome: Paraíba
+curto: Paraíba
+artigo: a
+regiao_id: estado_pb
+marca: PREVISÃO PARAÍBA
+marca_falada: Previsão Paraíba
+handle: previsaopb
+slogan: O tempo na Paraíba, do litoral ao Alto Sertão.
+repo: pabloramoa-dev/previsao-pb
+fuso_utc: -3
+timezone: America/Fortaleza
+recorte:
+  lat_min: -8.5
+  lat_max: -5.9
+  lon_min: -38.9
+  lon_max: -34.6
+litoral: true
+cenario: paraiba
+ticker: PARAÍBA
+titulos:
+  antes_de_sair: PARAÍBA ANTES DE SAIR
+  amanha_no_estado: AMANHÃ NA PARAÍBA
+apresentadores:
+  bira:
+    cargo: TEMPO NA PARAÍBA
+  bia:
+    cargo: O TEMPO DE AMANHÃ · PB
+hashtags:
+  padrao: ''
+  antes_de_sair: ''
+  chove_onde: ''
+  fim_de_semana: ''
+  vai_dar_praia: ''
+  vai_ao_jogo: ''
+  amanha_no_estado: ''
+legenda:
+  abrangencia: na Paraíba
+  unidade: cidade
+formatos_desligados:
+- vai_ao_jogo
+regioes:
+- rotulo: Grande João Pessoa
+  ids:
+  - joao_pessoa
+  - bayeux
+  - cabedelo
+  - conde
+  - lucena
+  - santa_rita
+  - alhandra
+  - caapora
+  - pedras_de_fogo
+  - pitimbu
+  zonas:
+  - z_grande_joao_pessoa
+- rotulo: Litoral Norte
+  ids:
+  - mamanguape
+  - baia_da_traicao
+  - capim
+  - curral_de_cima
+  - itapororoca
+  - jacarau
+  - marcacao
+  - mataraca
+  - pedro_regis
+  - rio_tinto
+  - cuite_de_mamanguape
+  zonas:
+  - z_litoral_norte
+- rotulo: Várzea
+  ids:
+  - sape
+  - cruz_do_espirito_santo
+  - juripiranga
+  - mari
+  - pilar
+  - riachao_do_poco
+  - sao_miguel_de_taipu
+  - sobrado
+  - sao_jose_dos_ramos
+  - caldas_brandao
+  - gurinhem
+  - juarez_tavora
+  - inga
+  - itatuba
+  - riachao_do_bacamarte
+  - itabaiana
+  - mogeiro
+  - salgado_de_sao_felix
+  zonas:
+  - z_varzea
+- rotulo: Brejo
+  ids:
+  - guarabira
+  - alagoa_grande
+  - alagoa_nova
+  - areia
+  - matinhas
+  - bananeiras
+  - borborema
+  - piloes
+  - serraria
+  - alagoinha
+  - aracagi
+  - belem
+  - caicara
+  - cuitegi
+  - duas_estradas
+  - lagoa_de_dentro
+  - logradouro
+  - mulungu
+  - piloezinhos
+  - pirpirituba
+  - serra_da_raiz
+  - sertaozinho
+  zonas:
+  - z_brejo
+- rotulo: Região de Campina
+  ids:
+  - campina_grande
+  - boa_vista
+  - fagundes
+  - lagoa_seca
+  - massaranduba
+  - puxinana
+  - queimadas
+  - serra_redonda
+  - areial
+  - esperanca
+  - montadas
+  - sao_sebastiao_de_lagoa_de_roca
+  - aroeiras
+  - gado_bravo
+  - santa_cecilia
+  - umbuzeiro
+  - natuba
+  zonas:
+  - z_regiao_de_campina
+- rotulo: Curimataú
+  ids:
+  - cuite
+  - algodao_de_jandaira
+  - olivedos
+  - pocinhos
+  - remigio
+  - soledade
+  - arara
+  - barra_de_santa_rosa
+  - damiao
+  - nova_floresta
+  - sossego
+  - araruna
+  - cacimba_de_dentro
+  - casserengue
+  - dona_ines
+  - riachao
+  - solanea
+  - tacima
+  zonas:
+  - z_curimatau
+- rotulo: Cariri
+  ids:
+  - monteiro
+  - alcantil
+  - barra_de_santana
+  - barra_de_sao_miguel
+  - boqueirao
+  - cabaceiras
+  - caraubas
+  - caturite
+  - gurjao
+  - riacho_de_santo_antonio
+  - santo_andre
+  - sao_domingos_do_cariri
+  - sao_joao_do_cariri
+  - amparo
+  - congo
+  - coxixola
+  - livramento
+  - parari
+  - sao_jose_dos_cordeiros
+  - serra_branca
+  - sume
+  - assuncao
+  - taperoa
+  - camalau
+  - ouro_velho
+  - prata
+  - sao_joao_do_tigre
+  - sao_sebastiao_do_umbuzeiro
+  - zabele
+  zonas:
+  - z_cariri
+- rotulo: Seridó
+  ids:
+  - santa_luzia
+  - barauna
+  - frei_martinho
+  - nova_palmeira
+  - pedra_lavrada
+  - picui
+  - cubati
+  - juazeirinho
+  - sao_vicente_do_serido
+  - tenorio
+  - junco_do_serido
+  - salgadinho
+  - sao_jose_do_sabugi
+  - sao_mamede
+  - varzea
+  zonas:
+  - z_serido
+- rotulo: Região de Patos
+  ids:
+  - patos
+  - areia_de_baraunas
+  - cacimba_de_areia
+  - mae_d_agua
+  - passagem
+  - quixaba
+  - santa_teresinha
+  - sao_jose_de_espinharas
+  - sao_jose_do_bonfim
+  zonas:
+  - z_regiao_de_patos
+- rotulo: Serra do Teixeira
+  ids:
+  - princesa_isabel
+  - agua_branca
+  - cacimbas
+  - desterro
+  - imaculada
+  - matureia
+  - teixeira
+  - juru
+  - manaira
+  - sao_jose_de_princesa
+  - tavares
+  zonas:
+  - z_serra_do_teixeira
+- rotulo: Vale do Piancó
+  ids:
+  - itaporanga
+  - aguiar
+  - igaracy
+  - nova_olinda
+  - pianco
+  - santana_dos_garrotes
+  - catingueira
+  - coremas
+  - emas
+  - olho_d_agua
+  - boa_ventura
+  - conceicao
+  - curral_velho
+  - diamante
+  - ibiara
+  - pedra_branca
+  - santa_ines
+  - santana_de_mangueira
+  - sao_jose_de_caiana
+  - serra_grande
+  zonas:
+  - z_vale_do_pianco
+- rotulo: Região de Catolé
+  ids:
+  - catole_do_rocha
+  - belem_do_brejo_do_cruz
+  - bom_sucesso
+  - brejo_do_cruz
+  - brejo_dos_santos
+  - jerico
+  - mato_grosso
+  - riacho_dos_cavalos
+  - sao_bento
+  - sao_jose_do_brejo_do_cruz
+  - lagoa
+  zonas:
+  - z_regiao_de_catole
+- rotulo: Alto Sertão
+  ids:
+  - sousa
+  - sao_joao_do_rio_do_peixe
+  - bom_jesus
+  - bonito_de_santa_fe
+  - cachoeira_dos_indios
+  - cajazeiras
+  - carrapateira
+  - monte_horebe
+  - poco_de_jose_de_moura
+  - santa_helena
+  - sao_jose_de_piranhas
+  - triunfo
+  - bernardino_batista
+  - poco_dantas
+  - joca_claudino
+  - uirauna
+  - aparecida
+  - lastro
+  - marizopolis
+  - nazarezinho
+  - santa_cruz
+  - sao_francisco
+  - sao_jose_da_lagoa_tapada
+  - vieiropolis
+  - cajazeirinhas
+  - condado
+  - paulista
+  - pombal
+  - sao_bentinho
+  - sao_domingos
+  - vista_serrana
+  - malta
+  zonas:
+  - z_alto_sertao
+falado: {}
+preposicoes:
+  na:
+  - Grande João Pessoa
+  - Várzea
+  - Região de Campina
+  - Região de Patos
+  - Serra do Teixeira
+  - Região de Catolé
+  'no':
+  - Litoral Norte
+  - Brejo
+  - Curimataú
+  - Cariri
+  - Seridó
+  - Vale do Piancó
+  - Alto Sertão
+  nas: []
+  nos: []
+destaques_semana: []
+rotacao_territorial: true
+territorios:
+- nome: Grande João Pessoa
+  microrregioes_ibge:
+  - João Pessoa
+  - Litoral Sul
+  ids:
+  - joao_pessoa
+  - bayeux
+  - cabedelo
+  - conde
+  - lucena
+  - santa_rita
+  - alhandra
+  - caapora
+  - pedras_de_fogo
+  - pitimbu
+  atencao_editorial: Chuva forte com maré alta; época mais chuvosa de abril a julho;
+    vento no mar.
+- nome: Litoral Norte
+  microrregioes_ibge:
+  - Litoral Norte
+  ids:
+  - mamanguape
+  - baia_da_traicao
+  - capim
+  - curral_de_cima
+  - itapororoca
+  - jacarau
+  - marcacao
+  - mataraca
+  - pedro_regis
+  - rio_tinto
+  - cuite_de_mamanguape
+  atencao_editorial: Chuva de abril a julho; rio Mamanguape; maré e vento na Baía
+    da Traição.
+- nome: Várzea
+  microrregioes_ibge:
+  - Sapé
+  - Itabaiana
+  ids:
+  - sape
+  - cruz_do_espirito_santo
+  - juripiranga
+  - mari
+  - pilar
+  - riachao_do_poco
+  - sao_miguel_de_taipu
+  - sobrado
+  - sao_jose_dos_ramos
+  - caldas_brandao
+  - gurinhem
+  - juarez_tavora
+  - inga
+  - itatuba
+  - riachao_do_bacamarte
+  - itabaiana
+  - mogeiro
+  - salgado_de_sao_felix
+  atencao_editorial: Nível do rio Paraíba na época chuvosa.
+- nome: Brejo
+  microrregioes_ibge:
+  - Brejo Paraibano
+  - Guarabira
+  ids:
+  - guarabira
+  - alagoa_grande
+  - alagoa_nova
+  - areia
+  - matinhas
+  - bananeiras
+  - borborema
+  - piloes
+  - serraria
+  - alagoinha
+  - aracagi
+  - belem
+  - caicara
+  - cuitegi
+  - duas_estradas
+  - lagoa_de_dentro
+  - logradouro
+  - mulungu
+  - piloezinhos
+  - pirpirituba
+  - serra_da_raiz
+  - sertaozinho
+  atencao_editorial: Serra úmida e mais fria no meio do ano; neblina e encostas na
+    época chuvosa.
+- nome: Região de Campina
+  microrregioes_ibge:
+  - Campina Grande
+  - Esperança
+  - Umbuzeiro
+  ids:
+  - campina_grande
+  - boa_vista
+  - fagundes
+  - lagoa_seca
+  - massaranduba
+  - puxinana
+  - queimadas
+  - serra_redonda
+  - areial
+  - esperanca
+  - montadas
+  - sao_sebastiao_de_lagoa_de_roca
+  - aroeiras
+  - gado_bravo
+  - santa_cecilia
+  - umbuzeiro
+  - natuba
+  atencao_editorial: Noites frias e garoa no meio do ano; chuva de abril a julho.
+- nome: Curimataú
+  microrregioes_ibge:
+  - Curimataú Ocidental
+  - Curimataú Oriental
+  ids:
+  - cuite
+  - algodao_de_jandaira
+  - olivedos
+  - pocinhos
+  - remigio
+  - soledade
+  - arara
+  - barra_de_santa_rosa
+  - damiao
+  - nova_floresta
+  - sossego
+  - araruna
+  - cacimba_de_dentro
+  - casserengue
+  - dona_ines
+  - riachao
+  - solanea
+  - tacima
+  atencao_editorial: Chuva de fevereiro a maio; ar seco no segundo semestre.
+- nome: Cariri
+  microrregioes_ibge:
+  - Cariri Oriental
+  - Cariri Ocidental
+  ids:
+  - monteiro
+  - alcantil
+  - barra_de_santana
+  - barra_de_sao_miguel
+  - boqueirao
+  - cabaceiras
+  - caraubas
+  - caturite
+  - gurjao
+  - riacho_de_santo_antonio
+  - santo_andre
+  - sao_domingos_do_cariri
+  - sao_joao_do_cariri
+  - amparo
+  - congo
+  - coxixola
+  - livramento
+  - parari
+  - sao_jose_dos_cordeiros
+  - serra_branca
+  - sume
+  - assuncao
+  - taperoa
+  - camalau
+  - ouro_velho
+  - prata
+  - sao_joao_do_tigre
+  - sao_sebastiao_do_umbuzeiro
+  - zabele
+  atencao_editorial: Uma das áreas mais secas do país; chuva de fevereiro a maio;
+    açude de Boqueirão.
+- nome: Seridó
+  microrregioes_ibge:
+  - Seridó Oriental Paraibano
+  - Seridó Ocidental Paraibano
+  ids:
+  - santa_luzia
+  - barauna
+  - frei_martinho
+  - nova_palmeira
+  - pedra_lavrada
+  - picui
+  - cubati
+  - juazeirinho
+  - sao_vicente_do_serido
+  - tenorio
+  - junco_do_serido
+  - salgadinho
+  - sao_jose_do_sabugi
+  - sao_mamede
+  - varzea
+  atencao_editorial: Chuva curta de fevereiro a maio; calor e ar seco no segundo semestre.
+- nome: Região de Patos
+  microrregioes_ibge:
+  - Patos
+  ids:
+  - patos
+  - areia_de_baraunas
+  - cacimba_de_areia
+  - mae_d_agua
+  - passagem
+  - quixaba
+  - santa_teresinha
+  - sao_jose_de_espinharas
+  - sao_jose_do_bonfim
+  atencao_editorial: Calor extremo de setembro a dezembro; chuva de janeiro a abril.
+- nome: Serra do Teixeira
+  microrregioes_ibge:
+  - Serra do Teixeira
+  ids:
+  - princesa_isabel
+  - agua_branca
+  - cacimbas
+  - desterro
+  - imaculada
+  - matureia
+  - teixeira
+  - juru
+  - manaira
+  - sao_jose_de_princesa
+  - tavares
+  atencao_editorial: 'Áreas altas: noites mais frias que o Sertão em volta.'
+- nome: Vale do Piancó
+  microrregioes_ibge:
+  - Piancó
+  - Itaporanga
+  ids:
+  - itaporanga
+  - aguiar
+  - igaracy
+  - nova_olinda
+  - pianco
+  - santana_dos_garrotes
+  - catingueira
+  - coremas
+  - emas
+  - olho_d_agua
+  - boa_ventura
+  - conceicao
+  - curral_velho
+  - diamante
+  - ibiara
+  - pedra_branca
+  - santa_ines
+  - santana_de_mangueira
+  - sao_jose_de_caiana
+  - serra_grande
+  atencao_editorial: Rio Piancó e açudes de Coremas e Mãe d'Água na época chuvosa.
+- nome: Região de Catolé
+  microrregioes_ibge:
+  - Catolé do Rocha
+  ids:
+  - catole_do_rocha
+  - belem_do_brejo_do_cruz
+  - bom_sucesso
+  - brejo_do_cruz
+  - brejo_dos_santos
+  - jerico
+  - mato_grosso
+  - riacho_dos_cavalos
+  - sao_bento
+  - sao_jose_do_brejo_do_cruz
+  - lagoa
+  atencao_editorial: Rio Piranhas em São Bento na época chuvosa; calor no segundo
+    semestre.
+- nome: Alto Sertão
+  microrregioes_ibge:
+  - Cajazeiras
+  - Sousa
+  ids:
+  - sousa
+  - sao_joao_do_rio_do_peixe
+  - bom_jesus
+  - bonito_de_santa_fe
+  - cachoeira_dos_indios
+  - cajazeiras
+  - carrapateira
+  - monte_horebe
+  - poco_de_jose_de_moura
+  - santa_helena
+  - sao_jose_de_piranhas
+  - triunfo
+  - bernardino_batista
+  - poco_dantas
+  - joca_claudino
+  - uirauna
+  - aparecida
+  - lastro
+  - marizopolis
+  - nazarezinho
+  - santa_cruz
+  - sao_francisco
+  - sao_jose_da_lagoa_tapada
+  - vieiropolis
+  - cajazeirinhas
+  - condado
+  - paulista
+  - pombal
+  - sao_bentinho
+  - sao_domingos
+  - vista_serrana
+  - malta
+  atencao_editorial: Rios do Peixe e Piranhas na época chuvosa, de janeiro a abril;
+    calor no segundo semestre.
+regioes_editoriais:
+- nome: Grande João Pessoa
+  territorios:
+  - Grande João Pessoa
+- nome: Litoral Norte
+  territorios:
+  - Litoral Norte
+- nome: Várzea
+  territorios:
+  - Várzea
+- nome: Brejo
+  territorios:
+  - Brejo
+- nome: Região de Campina
+  territorios:
+  - Região de Campina
+- nome: Curimataú
+  territorios:
+  - Curimataú
+- nome: Cariri
+  territorios:
+  - Cariri
+- nome: Seridó
+  territorios:
+  - Seridó
+- nome: Região de Patos
+  territorios:
+  - Região de Patos
+- nome: Serra do Teixeira
+  territorios:
+  - Serra do Teixeira
+- nome: Vale do Piancó
+  territorios:
+  - Vale do Piancó
+- nome: Região de Catolé
+  territorios:
+  - Região de Catolé
+- nome: Alto Sertão
+  territorios:
+  - Alto Sertão
+# true: os dois grupos trocam de turno a cada dia. Quem só vê o vídeo da manhã
+# (ou só o da noite) conhece as 13 regiões em dois dias, e cada dia tem todas.
+quadro_alternado: true
+quadro_por_turno:
+  manha:
+  - Grande João Pessoa
+  - Litoral Norte
+  - Várzea
+  - Brejo
+  - Região de Campina
+  - Curimataú
+  - Cariri
+  noite:
+  - Grande João Pessoa
+  - Seridó
+  - Região de Patos
+  - Serra do Teixeira
+  - Vale do Piancó
+  - Região de Catolé
+  - Alto Sertão
+rodizio_persistente: true
+destaques:
+  joao_pessoa: 2
+  campina_grande: 2
+  santa_rita: 4
+  bayeux: 5
+  cabedelo: 5
+  patos: 3
+  sousa: 6
+  cajazeiras: 6
+  guarabira: 4
+  mamanguape: 5
+  sape: 5
+  itabaiana: 6
+  areia: 5
+  bananeiras: 5
+  monteiro: 4
+  cabaceiras: 6
+  cuite: 5
+  picui: 5
+  princesa_isabel: 5
+  itaporanga: 5
+  catole_do_rocha: 5
+  pombal: 8
+duracao_max_s: 120

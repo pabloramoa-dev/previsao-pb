@@ -1,0 +1,117 @@
+# Peculiaridades do tempo na Paraíba, por região. Uma por vídeo, no máximo.
+#
+# Cada frase só vai ao ar quando a ÉPOCA (meses) e os DADOS DO DIA combinam:
+#   regioes      onde procurar (rótulos do quadro); vazio = estado inteiro
+#   chuva_mm     volume mínimo do dia em alguma cidade da região
+#   seco         true = nenhuma cidade da região com 1 mm ou mais
+#   pico         [h1, h2] = a hora de maior chuva precisa cair nesse intervalo
+#   max_c        máxima mínima exigida em alguma cidade
+#   min_ate      mínima do dia igual ou menor que isto em alguma cidade
+#   vento_kmh    vento médio (ou rajada) mínimo
+# {cidade} é a cidade da região que mais justifica a frase naquele dia.
+# As frases descrevem o costume da região: nunca anunciam maré, cheia ou
+# queimada como fato do dia, porque o canal não coleta esses dados.
+# Épocas de chuva: AESA (Sertão, Cariri e Curimataú de janeiro/fevereiro a
+# maio; Litoral, Brejo e Agreste de abril a julho).
+frases:
+- id: mare_joao_pessoa
+  meses: [4, 5, 6, 7]
+  regioes: [Grande João Pessoa]
+  chuva_mm: 20
+  fala: "Na Grande João Pessoa, chuva forte na hora da maré alta pode piorar os alagamentos. Vale olhar a tábua de marés."
+- id: litoral_epoca
+  meses: [4, 5, 6, 7]
+  regioes: [Grande João Pessoa, Litoral Norte]
+  chuva_mm: 10
+  fala: "No litoral, é a época mais chuvosa do ano, que costuma ir de abril a julho."
+- id: litoral_barco
+  meses: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  regioes: [Grande João Pessoa, Litoral Norte]
+  vento_kmh: 30
+  fala: "No litoral, com esse vento, confira o mar antes de sair de barco."
+- id: rio_mamanguape
+  meses: [4, 5, 6, 7]
+  regioes: [Litoral Norte]
+  chuva_mm: 20
+  fala: "No Litoral Norte, quem mora na beira do Rio Mamanguape deve acompanhar o nível da água."
+- id: rio_paraiba
+  meses: [3, 4, 5, 6, 7]
+  regioes: [Várzea]
+  chuva_mm: 20
+  fala: "Na Várzea, quem mora na beira do Rio Paraíba deve acompanhar o nível da água."
+- id: brejo_frio
+  meses: [6, 7, 8]
+  regioes: [Brejo]
+  min_ate: 19
+  fala: "No Brejo, é a época do friozinho de serra: à noite, {cidade} pede agasalho."
+- id: brejo_estrada
+  meses: [4, 5, 6, 7]
+  regioes: [Brejo]
+  chuva_mm: 15
+  fala: "No Brejo, a chuva deixa a estrada de serra escorregadia. Desça com calma."
+- id: campina_frio
+  meses: [6, 7, 8]
+  regioes: [Região de Campina]
+  min_ate: 19
+  fala: "Na região de Campina Grande, a noite de meio de ano pede agasalho."
+- id: campina_sao_joao
+  meses: [6]
+  regioes: [Região de Campina]
+  chuva_mm: 2
+  fala: "Em Campina Grande, junho é mês de São João e também de chuva: leve a capa para o forró."
+- id: cariri_seco
+  meses: [8, 9, 10, 11, 12]
+  regioes: [Cariri]
+  seco: true
+  fala: "O Cariri está entre as áreas mais secas do Brasil, e nesta época quase não chove."
+- id: cariri_boqueirao
+  meses: [2, 3, 4, 5]
+  regioes: [Cariri]
+  chuva_mm: 15
+  fala: "Chuva no Cariri ajuda a encher o açude de Boqueirão, que abastece Campina Grande."
+- id: curimatau_serido
+  meses: [2, 3, 4, 5]
+  regioes: [Curimataú, Seridó]
+  chuva_mm: 5
+  fala: "No Curimataú e no Seridó, a chuva costuma se concentrar nesta época, de fevereiro a maio."
+- id: sertao_calor
+  meses: [9, 10, 11, 12]
+  regioes: [Região de Patos, Vale do Piancó, Região de Catolé, Alto Sertão, Seridó]
+  max_c: 37
+  fala: "No Sertão, os meses de setembro a dezembro costumam ser os mais quentes do ano, e {cidade} sente."
+- id: sertao_inverno
+  meses: [1, 2, 3, 4]
+  regioes: [Região de Patos, Vale do Piancó, Região de Catolé, Alto Sertão, Serra do Teixeira]
+  chuva_mm: 10
+  fala: "No Sertão, é a época das chuvas, que o sertanejo chama de inverno."
+- id: sertao_seca
+  meses: [7, 8, 9, 10, 11, 12]
+  regioes: [Região de Patos, Vale do Piancó, Região de Catolé, Alto Sertão]
+  seco: true
+  max_c: 34
+  fala: "No Sertão da Paraíba, é a época da seca: não use fogo para limpar terreno."
+- id: teixeira_noite
+  meses: [6, 7, 8]
+  regioes: [Serra do Teixeira]
+  min_ate: 18
+  fala: "Na Serra do Teixeira, a altitude deixa a noite mais fria do que no Sertão em volta."
+- id: acudes_coremas
+  meses: [1, 2, 3, 4, 5]
+  regioes: [Vale do Piancó]
+  chuva_mm: 15
+  fala: "Chuva no Vale do Piancó ajuda a encher os açudes de Coremas e Mãe d'Água."
+- id: rio_piranhas
+  meses: [1, 2, 3, 4, 5]
+  regioes: [Alto Sertão, Região de Catolé]
+  chuva_mm: 20
+  fala: "Com chuva em {cidade}, quem mora perto do Rio Piranhas ou do Rio do Peixe deve acompanhar o nível da água."
+- id: chuva_no_interior
+  meses: [1, 2, 3]
+  regioes: []
+  chuva_mm: 5
+  fala: "Nesta época, a chuva costuma ser mais do interior. No litoral, ela ganha força a partir de abril."
+- id: chuva_no_leste
+  meses: [6, 7]
+  regioes: []
+  chuva_mm: 5
+  fala: "Nesta época, a chuva costuma ficar mais no litoral, no Brejo e no Agreste. No Sertão, ela já diminuiu."
