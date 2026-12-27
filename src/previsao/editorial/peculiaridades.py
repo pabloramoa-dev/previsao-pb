@@ -61,9 +61,10 @@ def _cidade(regra: dict[str, Any], locs: list[dict[str, Any]]) -> dict[str, Any]
             h = _hora_pico(l)
             if h is None or not regra['pico'][0] <= h <= regra['pico'][1]:
                 continue
-        # Frase de frio: a cidade citada é a mais fria, não a mais chuvosa.
+        # A cidade citada é a que mais justifica a frase: a mais fria na de
+        # frio, a mais chuvosa na de chuva, a mais quente na de calor.
         frio = -l['min_c'] if 'min_ate' in regra else 0
-        candidatas.append((frio, l.get('rain_mm') or 0, l.get('max_c') or 0, l.get('name', ''), l))
+        candidatas.append((frio, (l.get('rain_mm') or 0) if 'chuva_mm' in regra else 0, l.get('max_c') or 0, l.get('name', ''), l))
     return max(candidatas, key=lambda c: c[:4])[4] if candidatas else None
 
 

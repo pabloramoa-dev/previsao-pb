@@ -106,6 +106,13 @@ def test_frio_do_brejo_exige_minima_e_cita_a_mais_fria(canal):
     assert _cidade(regra,b(21,20)) is None and _cidade(regra,b(None,None)) is None
 
 
+def test_frase_de_calor_cita_a_cidade_mais_quente(canal):
+    from src.previsao.editorial.peculiaridades import _cidade,carregar
+    regra=next(r for r in carregar() if r['id']=='sertao_calor')
+    locs=[dict(id='ibiara',name='Ibiara',rain_mm=0.4,max_c=37),dict(id='patos',name='Patos',rain_mm=0,max_c=38)]
+    assert _cidade(regra,locs)['name']=='Patos'
+
+
 def test_regioes_das_frases_existem_no_quadro(canal):
     from src.previsao.editorial.peculiaridades import carregar
     rotulos={r[0] for r in canal.regioes(todas=True)}
