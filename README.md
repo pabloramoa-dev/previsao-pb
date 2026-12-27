@@ -34,7 +34,7 @@ O repositório é público: a mídia vai para a Meta pelos Releases do próprio 
 
 1. Cadastrar as credenciais por interface segura; não colocar tokens em arquivos, commits ou mensagens.
 2. Executar **Token Health**, conferir status `verified`, destino e identidade.
-3. Executar **Pilota Paraíba — previsão atualizada (sem publicar)** e conferir MP4, voz, legenda e capa.
+3. Executar **Piloto Paraíba — previsão atualizada (sem publicar)** e conferir MP4, voz, legenda e capa.
 4. Executar plantão com simulação e confirmar filtro PB. Simulações não podem publicar.
 5. Confirmar hospedagem acessível, registrar IG_CONNECTED_AT e ativar AUTOMATION_ENABLED.
 

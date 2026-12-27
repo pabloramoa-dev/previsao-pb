@@ -1,4 +1,4 @@
-name: Pilota Paraíba — previsão atualizada (sem publicar)
+name: Piloto Paraíba — previsão atualizada (sem publicar)
 on:
   workflow_dispatch:
   push:
