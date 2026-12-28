@@ -1,4 +1,48 @@
 {
- "versao": 1,
- "municipios": {}
+ "atualizado_em": "2026-12-28T18:01:15-03:00",
+ "municipios": {
+  "cabedelo": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "cajazeiras": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "catole_do_rocha": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "itaporanga": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "patos": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "picui": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "princesa_isabel": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  }
+ },
+ "versao": 1
 }
