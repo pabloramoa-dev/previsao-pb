@@ -47,3 +47,14 @@ def test_create_reel_respeita_a_pausa(monkeypatch):
     with pytest.raises(SystemExit):
         instagram.create_story('https://x/v.mp4')
     assert chamadas == []
+
+
+
+def test_liberacao_expressa_so_para_conexao_verificada_de_27_dezembro():
+    conexao = datetime.fromisoformat('2026-12-27T13:23:05-03:00')
+    agora = conexao + timedelta(hours=25)
+    assert janela.avaliar(conexao.isoformat(), agora)[0]
+    assert janela.avaliar(conexao.astimezone(timezone.utc).isoformat(), agora)[0]
+    assert not janela.avaliar((conexao + timedelta(seconds=1)).isoformat(), agora)[0]
+    assert not janela.avaliar(conexao.isoformat(), agora, '', '1')[0]
+    assert not janela.avaliar('', agora, 'autorizada')[0]
