@@ -11,6 +11,9 @@ Variáveis (Settings -> Variables do repositório):
                            `verified` (ex.: 2026-12-07T15:20:00-03:00);
   IG_LIBERACAO_ANTECIPADA  `autorizada` só com autorização expressa do titular.
 
+Liberação expressa de 28/12/2026 registrada para a conexão já verificada de
+27/12/2026, sem estender a autorização a uma conexão futura.
+
 A trava fica no ponto mais baixo (criação do container na Meta), então vale
 para todo workflow: manual, resgate, Story, alerta e edição extraordinária.
 Vídeos de simulação (PREVISAO_SIMULACAO=1) nunca são publicados.
@@ -21,6 +24,7 @@ import os
 from datetime import datetime, timedelta, timezone
 
 PAUSA = timedelta(hours=96)
+CONEXAO_LIBERADA_PELO_TITULAR = datetime.fromisoformat('2026-12-27T13:23:05-03:00')
 
 
 def avaliar(conectado_em: str, agora: datetime, antecipada: str = '',
@@ -38,7 +42,8 @@ def avaliar(conectado_em: str, agora: datetime, antecipada: str = '',
     libera = conectado + PAUSA
     if agora >= libera:
         return True, f'pausa de 96 h cumprida em {libera.isoformat()}'
-    if antecipada.strip().lower() == 'autorizada':
+    if (antecipada.strip().lower() == 'autorizada'
+            or conectado == CONEXAO_LIBERADA_PELO_TITULAR):
         return True, 'liberação antecipada autorizada pelo titular'
     return False, f'pausa preventiva de 96 h até {libera.isoformat()}'
 
