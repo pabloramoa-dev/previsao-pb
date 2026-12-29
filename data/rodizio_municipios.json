@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T18:01:15-03:00",
+ "atualizado_em": "2026-12-29T06:00:55-03:00",
  "municipios": {
   "cabedelo": {
    "origem": "reel",
@@ -19,9 +19,27 @@
    "ultima": "2026-12-29",
    "vezes": 1
   },
+  "diamante": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
   "itaporanga": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "lagoa": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "nova_palmeira": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-29",
    "vezes": 1
   },
@@ -40,6 +58,30 @@
   "princesa_isabel": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "santa_rita": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "santa_teresinha": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "sousa": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "tavares": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-29",
    "vezes": 1
   }
