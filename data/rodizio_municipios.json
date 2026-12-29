@@ -1,6 +1,12 @@
 {
- "atualizado_em": "2026-12-29T06:00:55-03:00",
+ "atualizado_em": "2026-12-29T18:01:36-03:00",
  "municipios": {
+  "bayeux": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "cabedelo": {
    "origem": "reel",
    "turno": "noite",
@@ -13,16 +19,34 @@
    "ultima": "2026-12-29",
    "vezes": 1
   },
+  "campina_grande": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "catole_do_rocha": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-29",
    "vezes": 1
   },
+  "cuite": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "diamante": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "guarabira": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "itaporanga": {
@@ -35,6 +59,18 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "mamanguape": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "monteiro": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "nova_palmeira": {
@@ -71,6 +107,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "sape": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "sousa": {
