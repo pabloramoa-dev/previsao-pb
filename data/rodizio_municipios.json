@@ -1,9 +1,27 @@
 {
- "atualizado_em": "2026-12-29T18:01:36-03:00",
+ "atualizado_em": "2026-12-30T06:00:53-03:00",
  "municipios": {
+  "areial": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "bananeiras": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "bayeux": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "cabaceiras": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-30",
    "vezes": 1
   },
@@ -37,6 +55,12 @@
    "ultima": "2026-12-30",
    "vezes": 1
   },
+  "curral_de_cima": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "diamante": {
    "origem": "reel",
    "turno": "manha",
@@ -49,10 +73,22 @@
    "ultima": "2026-12-30",
    "vezes": 1
   },
+  "itabaiana": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "itaporanga": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "joao_pessoa": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "lagoa": {
@@ -70,6 +106,12 @@
   "monteiro": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "nova_floresta": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-30",
    "vezes": 1
   },
