@@ -5,8 +5,7 @@ O que a pessoa precisa para decidir o dia, nesta ordem:
   2. ONDE e A QUE HORAS chove              -> horário, nunca só "%"
   3. quanto calor faz de verdade           -> sensação térmica, quando o dado existe
   4. o quadro das regiões                  -> a voz só diz a faixa
-  5. uma dica prática                      -> guarda-chuva ou casaco
-  6. CTA curto                             -> a central de atendimento responde
+  5. CTA curto                             -> a central de atendimento responde
 
 Regras:
   - com vários modelos (ICON/ECMWF/GFS/MET), cada número é a MEDIANA deles;
@@ -490,19 +489,7 @@ def batidas_util(snapshot, amanha, cidades):
     b.append(batida(fala, 'resumo', cidades=cidades,
                     titulo=('AMANHÃ' if amanha else 'HOJE') + ' NA PARAÍBA'))
 
-    # 6) uma dica prática
-    dicas = []
-    if grupos:
-        j = grupos[0]['janela']
-        dicas.append('leve guarda-chuva se for sair ' + PER_FALA[j[1]] if j and j[0] == 'periodo'
-                     else 'leve guarda-chuva se for sair ' + _periodo(_h(j[0])) if j and j[1]
-                     else 'leve guarda-chuva')
-    if not grupos and t_max < 22:
-        dicas.append('leve um casaco')
-    if dicas:
-        b.append(batida(_lista(dicas)[0].upper() + _lista(dicas)[1:] + '.'))
-
-    # 7) CTA curto
+    # 6) CTA curto
     b.append(batida(FALA_FINAL, 'cta',
                     chamada=CHAMADA_FINAL,
                     sub='Previsão todo dia às 6h e às 18h'))
@@ -572,10 +559,6 @@ def legenda_util(snapshot, batidas, amanha, assinatura='', hashtags=''):
     regional = next((x for x in batidas if (x.get('dados') or {}).get('regional')), None)
     if regional:
         linhas += ['', '🌎 ' + regional['legenda']]
-    dica = next((x for x in batidas[1:] if x['tipo'] == 'nenhum'
-                 and not (x.get('dados') or {}).get('regional')), None)
-    if dica:
-        linhas += ['', '💡 ' + dica['legenda']]
     cta = next((x for x in batidas if x['tipo'] == 'cta'), None)
     if cta:
         linhas += ['', cta['legenda'] + ' 👇']

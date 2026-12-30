@@ -479,7 +479,6 @@ def cena_quadro(p, cena, bat):
  <div class="qd-painel{compacto}">
   <div class="qd-head"><span>AS {len(cidades)} REGIÕES</span><span class="qd-cols"><b>MÍN</b><b>MÁX</b><b class="qd-hcolchuva">CHUVA</b></span></div>
   {"".join(linhas)}
-  <div class="qd-dicas" data-qa-bounds="true">{esc(" · ".join(p.get("dicas_praticas", [])))}</div>
  </div>'''
     return _scene(cena, p, NAVY2, miolo)
 
@@ -661,7 +660,6 @@ html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: {NAVY
 .qd-colchuva small {{ font-size:0.55em;margin-left:2px; }}
 .qd-metrics {{ display:flex;justify-content:space-between;gap:10px;font-family:"BarlowCB",sans-serif;font-size:30px;color:#b9ccdd;line-height:30px; }}
 .qd-metrics b {{ color:white;font-weight:700; }}
-.qd-dicas {{ font-family:"BarlowCB",sans-serif;font-size:26px;color:{YEL};margin-top:12px;text-align:center;line-height:1.25; }}
 .qd-reg {{ color:{YEL};letter-spacing:1px; }}
 .qd-topo.qd-compacto {{ top: 240px; }}
 .qd-painel.qd-compacto {{ top: 328px; padding: 12px 24px 12px; }}
@@ -676,7 +674,6 @@ html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: {NAVY
 .qd-compacto .qd-cels {{ font-size:38px;gap:16px; }}
 .qd-compacto .qd-cels span {{ width:74px; }}
 .qd-compacto .qd-cels span.qd-colchuva {{ width:104px; }}
-.qd-compacto .qd-dicas {{ font-size:22px;margin-top:6px; }}
 .qd-compacto .qd-metrics {{ font-size:23px;line-height:26px; }}
 /* ---------- alerta ---------- */
 .al-fundo {{ position: absolute; inset: 0; background-color: {RED}; background-image: repeating-linear-gradient(135deg, rgba(0,0,0,0.18) 0 44px, rgba(0,0,0,0) 44px 88px); }}
