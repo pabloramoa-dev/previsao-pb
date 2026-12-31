@@ -1,16 +1,40 @@
 {
- "atualizado_em": "2026-12-31T06:00:50-03:00",
+ "atualizado_em": "2026-12-31T18:01:18-03:00",
  "municipios": {
+  "algodao_de_jandaira": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "alhandra": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-31",
    "vezes": 1
   },
+  "areia": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "areial": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "assuncao": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
+  "baia_da_traicao": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
    "vezes": 1
   },
   "bananeiras": {
@@ -97,6 +121,12 @@
    "ultima": "2026-12-30",
    "vezes": 1
   },
+  "gurinhem": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "itabaiana": {
    "origem": "reel",
    "turno": "manha",
@@ -169,6 +199,12 @@
    "ultima": "2026-12-29",
    "vezes": 1
   },
+  "pedras_de_fogo": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "picui": {
    "origem": "reel",
    "turno": "noite",
@@ -191,6 +227,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "puxinana": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
    "vezes": 1
   },
   "quixaba": {
