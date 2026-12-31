@@ -1,6 +1,12 @@
 {
- "atualizado_em": "2026-12-30T18:01:56-03:00",
+ "atualizado_em": "2026-12-31T06:00:50-03:00",
  "municipios": {
+  "alhandra": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "areial": {
    "origem": "reel",
    "turno": "manha",
@@ -17,6 +23,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "belem_do_brejo_do_cruz": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
    "vezes": 1
   },
   "cabaceiras": {
@@ -103,6 +115,18 @@
    "ultima": "2026-12-30",
    "vezes": 1
   },
+  "juazeirinho": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
+  "juru": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "lagoa": {
    "origem": "reel",
    "turno": "manha",
@@ -151,6 +175,12 @@
    "ultima": "2026-12-29",
    "vezes": 1
   },
+  "poco_de_jose_de_moura": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "pombal": {
    "origem": "reel",
    "turno": "noite",
@@ -161,6 +191,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "quixaba": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
    "vezes": 1
   },
   "riacho_dos_cavalos": {
@@ -179,6 +215,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "santana_dos_garrotes": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
    "vezes": 1
   },
   "sao_jose_do_bonfim": {
