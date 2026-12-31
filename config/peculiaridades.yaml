@@ -18,7 +18,7 @@ frases:
   meses: [4, 5, 6, 7]
   regioes: [Grande João Pessoa]
   chuva_mm: 20
-  fala: "Na Grande João Pessoa, chuva forte na hora da maré alta pode piorar os alagamentos. Vale olhar a tábua de marés."
+  fala: "Na Grande João Pessoa, chuva forte na hora da maré alta pode piorar os alagamentos."
 - id: litoral_epoca
   meses: [4, 5, 6, 7]
   regioes: [Grande João Pessoa, Litoral Norte]
@@ -28,37 +28,37 @@ frases:
   meses: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
   regioes: [Grande João Pessoa, Litoral Norte]
   vento_kmh: 30
-  fala: "No litoral, com esse vento, confira o mar antes de sair de barco."
+  fala: "No litoral, a previsão indica vento forte."
 - id: rio_mamanguape
   meses: [4, 5, 6, 7]
   regioes: [Litoral Norte]
   chuva_mm: 20
-  fala: "No Litoral Norte, quem mora na beira do Rio Mamanguape deve acompanhar o nível da água."
+  fala: "No Litoral Norte, há chuva prevista na região do Rio Mamanguape."
 - id: rio_paraiba
   meses: [3, 4, 5, 6, 7]
   regioes: [Várzea]
   chuva_mm: 20
-  fala: "Na Várzea, quem mora na beira do Rio Paraíba deve acompanhar o nível da água."
+  fala: "Na Várzea, há chuva prevista na região do Rio Paraíba."
 - id: brejo_frio
   meses: [6, 7, 8]
   regioes: [Brejo]
   min_ate: 19
-  fala: "No Brejo, é a época do friozinho de serra: à noite, {cidade} pede agasalho."
+  fala: "No Brejo, é a época do frio de serra, inclusive em {cidade}."
 - id: brejo_estrada
   meses: [4, 5, 6, 7]
   regioes: [Brejo]
   chuva_mm: 15
-  fala: "No Brejo, a chuva deixa a estrada de serra escorregadia. Desça com calma."
+  fala: "No Brejo, a chuva pode deixar as estradas de serra escorregadias."
 - id: campina_frio
   meses: [6, 7, 8]
   regioes: [Região de Campina]
   min_ate: 19
-  fala: "Na região de Campina Grande, a noite de meio de ano pede agasalho."
+  fala: "Na região de Campina Grande, as noites de meio de ano são mais frias."
 - id: campina_sao_joao
   meses: [6]
   regioes: [Região de Campina]
   chuva_mm: 2
-  fala: "Em Campina Grande, junho é mês de São João e também de chuva: leve a capa para o forró."
+  fala: "Em Campina Grande, junho é mês de São João e também de chuva."
 - id: cariri_seco
   meses: [8, 9, 10, 11, 12]
   regioes: [Cariri]
@@ -89,7 +89,7 @@ frases:
   regioes: [Região de Patos, Vale do Piancó, Região de Catolé, Alto Sertão]
   seco: true
   max_c: 34
-  fala: "No Sertão da Paraíba, é a época da seca: não use fogo para limpar terreno."
+  fala: "No Sertão da Paraíba, é a época da seca."
 - id: teixeira_noite
   meses: [6, 7, 8]
   regioes: [Serra do Teixeira]
@@ -104,7 +104,7 @@ frases:
   meses: [1, 2, 3, 4, 5]
   regioes: [Alto Sertão, Região de Catolé]
   chuva_mm: 20
-  fala: "Com chuva em {cidade}, quem mora perto do Rio Piranhas ou do Rio do Peixe deve acompanhar o nível da água."
+  fala: "Chuva prevista em {cidade}, na região dos rios Piranhas e Peixe."
 - id: chuva_no_interior
   meses: [1, 2, 3]
   regioes: []
