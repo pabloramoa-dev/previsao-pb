@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T06:01:21-03:00",
+ "atualizado_em": "2027-01-01T18:01:44-03:00",
  "municipios": {
   "algodao_de_jandaira": {
    "origem": "reel",
@@ -59,6 +59,18 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-31",
+   "vezes": 1
+  },
+  "bonito_de_santa_fe": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
+   "vezes": 1
+  },
+  "brejo_dos_santos": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "cabaceiras": {
@@ -175,6 +187,12 @@
    "ultima": "2026-12-30",
    "vezes": 1
   },
+  "manaira": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
+   "vezes": 1
+  },
   "matureia": {
    "origem": "reel",
    "turno": "noite",
@@ -208,8 +226,8 @@
   "patos": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-29",
-   "vezes": 1
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "pedras_de_fogo": {
    "origem": "reel",
@@ -221,6 +239,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "pitimbu": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "poco_de_jose_de_moura": {
@@ -263,6 +287,18 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2027-01-01",
+   "vezes": 1
+  },
+  "salgadinho": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
+   "vezes": 1
+  },
+  "santa_ines": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "santa_rita": {
