@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T18:01:18-03:00",
+ "atualizado_em": "2027-01-01T06:01:21-03:00",
  "municipios": {
   "algodao_de_jandaira": {
    "origem": "reel",
@@ -11,6 +11,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-31",
+   "vezes": 1
+  },
+  "aracagi": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
    "vezes": 1
   },
   "areia": {
@@ -75,9 +81,9 @@
   },
   "campina_grande": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-30",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 2
   },
   "catole_do_rocha": {
    "origem": "reel",
@@ -142,8 +148,8 @@
   "joao_pessoa": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-30",
-   "vezes": 1
+   "ultima": "2027-01-01",
+   "vezes": 2
   },
   "juazeirinho": {
    "origem": "reel",
@@ -191,6 +197,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "ouro_velho": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
    "vezes": 1
   },
   "patos": {
@@ -247,6 +259,12 @@
    "ultima": "2026-12-31",
    "vezes": 1
   },
+  "rio_tinto": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "santa_rita": {
    "origem": "reel",
    "turno": "manha",
@@ -271,10 +289,22 @@
    "ultima": "2026-12-31",
    "vezes": 1
   },
+  "sao_jose_dos_ramos": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "sape": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "sossego": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
    "vezes": 1
   },
   "sousa": {
