@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T18:01:44-03:00",
+ "atualizado_em": "2027-01-02T06:00:52-03:00",
  "municipios": {
   "algodao_de_jandaira": {
    "origem": "reel",
@@ -85,6 +85,12 @@
    "ultima": "2026-12-29",
    "vezes": 1
   },
+  "cacimbas": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 1
+  },
   "cajazeiras": {
    "origem": "reel",
    "turno": "noite",
@@ -143,6 +149,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2027-01-01",
+   "vezes": 1
+  },
+  "igaracy": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "itabaiana": {
@@ -221,6 +233,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2027-01-01",
+   "vezes": 1
+  },
+  "passagem": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "patos": {
@@ -304,8 +322,8 @@
   "santa_rita": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-29",
-   "vezes": 1
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "santa_teresinha": {
    "origem": "reel",
@@ -319,10 +337,28 @@
    "ultima": "2026-12-31",
    "vezes": 1
   },
+  "sao_jose_de_piranhas": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 1
+  },
   "sao_jose_do_bonfim": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-31",
+   "vezes": 1
+  },
+  "sao_jose_do_brejo_do_cruz": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 1
+  },
+  "sao_jose_do_sabugi": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "sao_jose_dos_ramos": {
